@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_menu">#FF0E0E10</color>
+    <color name="black">#FF121214</color>
+    <color name="white">#FFF4FDFF</color>
+    <color name="green">#FF296166</color>
+    <color name="red">#FFE0655A</color>
+</resources>

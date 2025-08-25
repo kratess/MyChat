@@ -1,0 +1,43 @@
+<web-app xmlns="http://java.sun.com/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+                      http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+         version="3.0">
+    <display-name>MyChat</display-name>
+
+    <!-- CORS Filter (runs first) -->
+    <filter>
+        <filter-name>CorsFilter</filter-name>
+        <filter-class>dev.kratess.mychat.filter.CorsFilter</filter-class>
+        <async-supported>true</async-supported>
+    </filter>
+
+    <!-- Auth Filter (runs second) [async] -->
+    <filter>
+        <filter-name>AuthFilter</filter-name>
+        <filter-class>dev.kratess.mychat.filter.AuthFilter</filter-class>
+        <async-supported>true</async-supported>
+    </filter>
+
+    <!-- CORS Filter Mapping -->
+    <filter-mapping>
+        <filter-name>CorsFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <!-- Auth Filter Mapping -->
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/auth/signout</url-pattern>
+    </filter-mapping>
+
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/auth/me</url-pattern>
+    </filter-mapping>
+
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/api/*</url-pattern>
+    </filter-mapping>
+</web-app>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_graph"
+    app:startDestination="@+id/chats_graph">
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="dev.kratess.mychat.ui.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <include app:graph="@navigation/chats_graph" />
+
+    <action
+        android:id="@+id/action_global_chats_graph"
+        app:destination="@id/chats_graph"
+        app:popUpTo="@id/main_graph"
+        app:popUpToInclusive="true" />
+
+    <include app:graph="@navigation/chat_graph" />
+
+    <action
+        android:id="@+id/action_global_chat_graph"
+        app:destination="@id/chat_graph"
+        app:popUpTo="@id/navigation_create_chat"
+        app:popUpToInclusive="true" />
+</navigation>

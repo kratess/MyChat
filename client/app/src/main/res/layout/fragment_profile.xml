@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:dividerDrawable="@drawable/divider_16dp"
+    app:flexDirection="column"
+    app:showDivider="middle"
+    tools:context=".ui.chats.ChatsFragment">
+
+    <dev.kratess.mychat.ui.component.TitleComponent
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.google.android.flexbox.FlexboxLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:alignItems="center"
+        app:dividerDrawable="@drawable/divider_32dp"
+        app:flexDirection="column"
+        app:justifyContent="center"
+        app:layout_flexGrow="1"
+        app:showDivider="middle">
+
+        <com.google.android.flexbox.FlexboxLayout
+            android:layout_width="260dp"
+            android:layout_height="wrap_content"
+            app:alignItems="center"
+            app:dividerDrawable="@drawable/divider_16dp"
+            app:flexDirection="column"
+            app:showDivider="middle">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/propic"
+                android:layout_width="192dp"
+                android:layout_height="192dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/default_gradient"
+                app:shapeAppearanceOverlay="@style/RoundedImageView" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/propic_change"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/button_background"
+                android:backgroundTint="@color/green"
+                android:fontFamily="@font/geist_bold"
+                android:gravity="center"
+                android:text="@string/propic_change"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/propic_delete"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/button_background"
+                android:backgroundTint="@color/red"
+                android:fontFamily="@font/geist_bold"
+                android:gravity="center"
+                android:text="@string/propic_delete"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+        </com.google.android.flexbox.FlexboxLayout>
+
+        <com.google.android.flexbox.FlexboxLayout
+            android:layout_width="260dp"
+            android:layout_height="wrap_content"
+            app:alignItems="center"
+            app:dividerDrawable="@drawable/divider_16dp"
+            app:flexDirection="column"
+            app:showDivider="middle">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/geist_regular"
+                    android:text="@string/username"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/input_username"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:maxLength="32"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/edit_text_background"
+                    android:fontFamily="@font/geist_regular"
+                    android:hint="@string/username"
+                    android:paddingHorizontal="12dp"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textCursorDrawable="@null" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/username_change"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/button_background"
+                android:backgroundTint="@color/green"
+                android:fontFamily="@font/geist_bold"
+                android:gravity="center"
+                android:text="@string/username_change"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+        </com.google.android.flexbox.FlexboxLayout>
+
+        <TextView
+            android:id="@+id/sign_out"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/geist_regular"
+            android:text="@string/sign_out"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+    </com.google.android.flexbox.FlexboxLayout>
+
+</com.google.android.flexbox.FlexboxLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chat_graph"
+    app:startDestination="@+id/navigation_chat">
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="dev.kratess.mychat.ui.chat.ChatFragment"
+        android:label="@string/title_chat"
+        tools:layout="@layout/fragment_chat">
+
+        <action
+            android:id="@+id/action_navigation_chat_to_navigation_settings_chat"
+            app:destination="@id/navigation_settings_chat" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_settings_chat"
+        android:name="dev.kratess.mychat.ui.settingschat.SettingsChatFragment"
+        tools:layout="@layout/fragment_settings_chat">
+        <action
+            android:id="@+id/action_navigation_settings_chat_to_navigation_chat"
+            app:destination="@id/navigation_chat" />
+    </fragment>
+</navigation>

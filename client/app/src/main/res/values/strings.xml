@@ -1,0 +1,80 @@
+<resources>
+    <!-- app -->
+    <string name="app_name">MyChat</string>
+
+    <!-- navigation -->
+    <string name="title_profile">Profile</string>
+    <string name="title_chats">Chats</string>
+    <string name="title_chat">Chat</string>
+    <string name="create_chat">Create chat</string>
+    <string name="settings_chat">Settings</string>
+    <string name="title_create_chat">Create Chat</string>
+
+    <!-- http -->
+    <string name="base_url">http://192.168.66.97:8080/MyChat</string>
+
+    <!-- errors -->
+    <string name="unexpected_error">Unexpected error occurred</string>
+    <string name="select_chat_first">Select a chat first</string>
+
+    <!-- validation -->
+    <string name="not_blank">must not be blank</string>
+    <string name="between_1_32">must be between 1 and 32 characters</string>
+    <string name="between_4_32">must be between 4 and 32 characters</string>
+    <string name="between_8_32">must be between 8 and 32 characters</string>
+    <string name="between_1_256">must be between 1 and 256 characters</string>
+
+    <!-- auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_up_instead">Don\'t have an account? <u>Sign Up</u></string>
+    <string name="sign_in_instead">Already have an account? <u>Sign In</u></string>
+    <string name="authenticated">Authenticated successfully!</string>
+
+    <!-- profile -->
+    <string name="propic_change">Change Propic</string>
+    <string name="propic_delete">Delete Propic</string>
+    <string name="username_change">Change username</string>
+    <string name="sign_out"><u>Sign Out</u></string>
+    <string name="signed_out">Sign out successfully!</string>
+    <string name="propic_changed">Propic changed</string>
+    <string name="propic_deleted">Propic deleted</string>
+    <string name="username_changed">Username changed successfully!</string>
+
+    <!-- chats -->
+    <string name="search">Search...</string>
+
+    <!-- chat -->
+    <string name="name">Name</string>
+    <string name="description">Description</string>
+    <string name="type">Type</string>
+    <string name="type_public">Public</string>
+    <string name="type_private">Private</string>
+    <string name="input_chat">Say something…</string>
+    <string name="message_copied">Message copied</string>
+    <string name="forward_via">Forward message via</string>
+    <string name="requests">Requests</string>
+    <string name="chat_updated">Chat updated</string>
+    <string name="chat_deleted">Chat deleted</string>
+    <string name="request_accepted">Request accepted</string>
+    <string name="request_rejected">Request rejected</string>
+    <string name="request">Request</string>
+    <string name="request_pending">Pending request</string>
+    <string name="request_withdrawn">Request withdrawn</string>
+    <string name="join">Join</string>
+    <string name="request_sent">Request sent</string>
+    <string name="joined_chat">Joined chat</string>
+    <string name="cannot_delete">Cannot delete this message</string>
+    <string name="messaged_deleted">Message deleted</string>
+
+    <!-- values -->
+    <string name="back">Back</string>
+    <string name="submit">Submit</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="copy">Copy</string>
+    <string name="forward">Forward</string>
+    <string name="delete">Delete</string>
+</resources>

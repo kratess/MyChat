@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:dividerDrawable="@drawable/divider_16dp"
+    app:flexDirection="column"
+    app:showDivider="middle"
+    tools:context=".ui.chat.ChatFragment">
+
+    <dev.kratess.mychat.ui.component.TitleComponent
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_flexGrow="1"
+        tools:listitem="@layout/item_message" />
+
+    <EditText
+        android:id="@+id/input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/edit_text_background"
+        android:fontFamily="@font/geist_regular"
+        android:hint="@string/input_chat"
+        android:inputType="text"
+        android:maxLength="256"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:visibility="gone"
+        android:textCursorDrawable="@null" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/chat_request"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="48dp"
+        android:background="@drawable/button_background"
+        android:backgroundTint="@color/green"
+        android:fontFamily="@font/geist_bold"
+        android:gravity="center"
+        android:text="@string/request"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp" />
+
+</com.google.android.flexbox.FlexboxLayout>

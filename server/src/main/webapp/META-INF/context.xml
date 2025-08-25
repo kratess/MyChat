@@ -1,0 +1,21 @@
+<Context>
+    <Resource name="jdbc/mariaDB"
+              auth="Container"
+              type="javax.sql.DataSource"
+              factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+              driverClassName="org.mariadb.jdbc.Driver"
+              url="jdbc:mariadb://********"
+              username="mychat"
+              password="********"
+              maxActive="20"
+              maxIdle="10"
+              maxWait="10000"
+              validationQuery="SELECT 1"
+              testOnBorrow="true"
+    />
+    <Environment name="jwt/secretKey"
+                 value="*********"
+                 type="java.lang.String"
+                 override="false"/>
+    <Environment name="jwt/expiryMs" value="2592000000" type="java.lang.String"/> <!-- 30 days in milliseconds -->
+</Context>
